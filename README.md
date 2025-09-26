@@ -47,17 +47,3 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thesiddark&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thesiddark&show_icons=true&count_private=true&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-<p align="center">
-  <i>“Still figuring things out, but making progress — one commit at a time.”</i>
-</p>
