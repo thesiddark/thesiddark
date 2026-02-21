@@ -8,9 +8,9 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently building **something exciting** at a startup  
+- 🔭 Currently building **something exciting** at a startup like a alien 
 - 🌱 Always learning **whatever catches my curiosity**  
-- 👨‍💻 My projects will be here: **[Coming Soon](#)**  
+- 👨‍💻 My projects will be here: something bigger than you think 
 - 💬 Talk to me about **AI, Python, React, movies, or gaming 🎮**  
 - 📫 Reach me at **sidharthsiddhu555@gmail.com**  
 - ⚡ Fun fact: **I probably overthink more than I code.**
